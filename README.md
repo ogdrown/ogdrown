@@ -25,12 +25,13 @@ I like building tools that solve real problems and scale.
 
 <p align="center">
   <img 
-    src="https://github-readme-stats.vercel.app/api?username=ogdrown&show_icons=true&theme=github_light&hide_border=true" 
-    height="165"
+    src="https://github-readme-stats.vercel.app/api?username=ogdrown&show_icons=true&theme=github_light&hide_border=true&rank_icon=github"
   />
+</p>
+
+<p align="center">
   <img 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ogdrown&layout=compact&theme=github_light&hide_border=true" 
-    height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ogdrown&layout=compact&theme=github_light&hide_border=true"
   />
 </p>
 
