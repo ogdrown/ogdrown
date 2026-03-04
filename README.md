@@ -1,16 +1,72 @@
-## Hi there 👋
+<h1 align="center">ogdrown</h1>
+<p align="center">
+  Backend Developer • Automation Engineer • Creative Tech
+</p>
 
-<!--
-**ogdrown/ogdrown** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ogdrown&color=blue" />
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About Me
+
+- 🐹 Building projects with **Go**
+- 🤖 Automation & scraping systems
+- 🗄️ SQL & database architecture
+- 🌐 Backend APIs & performance-focused systems
+- 🎬 Creative tech & digital experiments
+
+I like building tools that solve real problems and scale.
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img 
+    src="https://github-readme-stats.vercel.app/api?username=ogdrown&show_icons=true&theme=github_light&hide_border=true" 
+    height="165"
+  />
+  <img 
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ogdrown&layout=compact&theme=github_light&hide_border=true" 
+    height="165"
+  />
+</p>
+
+---
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img 
+    src="https://streak-stats.demolab.com?user=ogdrown&theme=default&hide_border=true" 
+  />
+</p>
+
+---
+
+## ⚙️ Core Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=go,python,nodejs,js,ts,mysql,postgres,docker,linux,git" />
+</p>
+
+---
+
+## 🏗️ What I Build
+
+- ⚡ High-performance backend APIs  
+- 🤖 Business automation systems  
+- 📍 Data extraction tools (maps, leads, scraping)  
+- 🗄️ Structured SQL data pipelines  
+- 🧩 Scalable micro tools  
+
+---
+
+## 📌 Current Focus
+
+```text
+> Scaling Go projects
+> Building automation SaaS ideas
+> Improving database performance
