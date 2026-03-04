@@ -1,4 +1,4 @@
-<h1 align="center">ogdrown</h1>
+<h1 align="center">Drown</h1>
 <p align="center">
   Backend Developer • Automation Engineer • Creative Tech
 </p>
